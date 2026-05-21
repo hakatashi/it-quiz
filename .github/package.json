@@ -19,7 +19,7 @@
     "diff": "^9.0.0",
     "dotenv": "^17.4.2",
     "fs-extra": "^11.3.5",
-    "googleapis": "^171.4.0",
+    "googleapis": "^172.0.0",
     "isomorphic-git": "^1.38.1",
     "js-yaml": "^4.1.1",
     "json-schema-to-typescript": "^15.0.4",
